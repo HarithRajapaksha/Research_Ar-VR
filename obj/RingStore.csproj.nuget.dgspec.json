@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore\\RingStore.csproj": {}
+    "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore.csproj": {}
   },
   "projects": {
-    "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore\\RingStore.csproj": {
+    "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore\\RingStore.csproj",
+        "projectUniqueName": "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore.csproj",
         "projectName": "RingStore",
-        "projectPath": "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore\\RingStore.csproj",
+        "projectPath": "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore.csproj",
         "packagesPath": "C:\\Users\\Harith Rajapaksha\\.nuget\\packages\\",
-        "outputPath": "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\RingStore\\obj\\",
+        "outputPath": "D:\\Tishan Mithun\\Research_Ar-VR\\backend\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Harith Rajapaksha\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -46,7 +46,33 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.2.0, )"
+            },
+            "CloudinaryDotNet": {
+              "target": "Package",
+              "version": "[1.29.2, )"
+            },
+            "Google.Apis.Auth": {
+              "target": "Package",
+              "version": "[1.75.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[10.0.10, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[10.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
               "target": "Package",
               "version": "[10.0.10, )"
             }
