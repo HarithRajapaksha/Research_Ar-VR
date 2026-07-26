@@ -23,6 +23,7 @@ namespace RingStore.Controller
         }
 
         // GET: api/category
+        [AllowAnonymous]
         [HttpGet]
         public async Task<ActionResult<IEnumerable<CategoryResponseDto>>> GetCategories()
         {
@@ -40,6 +41,7 @@ namespace RingStore.Controller
         }
 
         // GET: api/category/5
+        [AllowAnonymous]
         [HttpGet("{id}")]
         public async Task<ActionResult<CategoryResponseDto>> GetCategory(int id)
         {
@@ -162,5 +164,19 @@ namespace RingStore.Controller
 
             return NoContent();
         }
+
+
+
+         //test api
+        [AllowAnonymous]
+        [HttpGet("test")]
+        public async Task<ActionResult<CategoryResponseDto>> TestApi()
+        {
+          
+            return Ok("API is working");
+            
+        }
+
+
     }
 }

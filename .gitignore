@@ -1,0 +1,14 @@
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local database and SQLite sidecar files
+jewelry_shop.db
+jewelry_shop.db-shm
+jewelry_shop.db-wal
+
+# ASP.NET Core / local development artifacts
+appsettings.Local.json

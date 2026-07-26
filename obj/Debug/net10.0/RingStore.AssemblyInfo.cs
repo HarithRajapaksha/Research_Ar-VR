@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RingStore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad9fb3e57427c676212464c4f704113754d43600")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60e21cfb613b2220843f42dc3f7e35860dabe651")]
 [assembly: System.Reflection.AssemblyProductAttribute("RingStore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RingStore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

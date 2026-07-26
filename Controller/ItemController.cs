@@ -23,6 +23,7 @@ namespace RingStore.Controller
         }
 
         // GET: api/item
+        [AllowAnonymous]
         [HttpGet]
         public async Task<ActionResult<IEnumerable<ItemResponseDto>>> GetItems([FromQuery] int? categoryId)
         {
@@ -50,6 +51,7 @@ namespace RingStore.Controller
         }
 
         // GET: api/item/5
+        [AllowAnonymous]
         [HttpGet("{id}")]
         public async Task<ActionResult<ItemResponseDto>> GetItem(int id)
         {
